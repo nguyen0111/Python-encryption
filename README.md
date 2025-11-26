@@ -8,6 +8,12 @@ It works by shuffling a list of characters and using the shuffled version as the
 - Decrypt messages using the same key
 - Uses digits, letters, punctuation, and space
 
+## Usage
+1. Run the program.
+2. Enter the message you want to encrypt.
+3. Copy the encrypted message.
+4. Use the program to decrypt it back to the original message.
+
 ## How to Run
 1. Make sure Python is installed.
 2. Run the script:
